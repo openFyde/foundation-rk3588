@@ -2,15 +2,15 @@
 # Distributed under the terms of the GNU General Public License v2
 
 EAPI=7
-CROS_WORKON_REPO="git@gitlab.fydeos.xyz:openfyde/projects"
+CROS_WORKON_REPO="https://github.com/rockchip-linux"
 
 CROS_WORKON_COMMIT="14a361a75bbfe196c1fcd57dae6bdf02d87a9a32"
 
 # CROS_WORKON_REPO + CROS_WORKON_PROJECT will be the whole url for rockchip kernel example: http://git/xxxx/repo/rk-kernel
-CROS_WORKON_PROJECT="rk-kernel"
+CROS_WORKON_PROJECT="kernel"
 # clone the kernel resource to ~/trunk/src/third_party/kernel/v5.10-rockchip to speed up the compiling.
 CROS_WORKON_LOCALNAME="kernel/v6.1-rockchip"
-CROS_WORKON_EGIT_BRANCH="linux-6.1-stan-rkr3.2"
+CROS_WORKON_EGIT_BRANCH="develop-6.1"
 CROS_WORKON_INCREMENTAL_BUILD="1"
 CROS_WORKON_MANUAL_UPREV=1
 
